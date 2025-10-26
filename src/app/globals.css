@@ -1,33 +1,13 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import 'tailwindcss/preflight';
+@import 'tailwindcss/utilities';
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Global styles */
 html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+  background-color: #f9fbf5;
+  color: #007a3e;
 }
 
 a {
@@ -39,4 +19,35 @@ a {
   html {
     color-scheme: dark;
   }
+}
+
+/* CSS Variables for shadcn/ui components */
+:root {
+  --radius: 0.5rem;
+
+  --background: 84 33% 97%; /* #f9fbf5 */
+  --foreground: 157 100% 24%; /* #007a3e */
+  --card: 140 47% 92%; /* #e6f3ec */
+  --card-foreground: 157 100% 24%; /* #007a3e */
+  --popover: 0 0% 100%; /* #ffffff */
+  --popover-foreground: 157 100% 24%; /* #007a3e */
+  --primary: 157 100% 24%; /* #007a3e */
+  --primary-foreground: 0 0% 100%; /* #ffffff */
+  --secondary: 140 47% 92%; /* #e6f3ec */
+  --secondary-foreground: 157 100% 24%; /* #007a3e */
+  --muted: 140 47% 92%; /* #e6f3ec */
+  --muted-foreground: 0 0% 36%; /* #5c5c5c */
+  --accent: 140 47% 92%; /* #e6f3ec */
+  --accent-foreground: 157 100% 24%; /* #007a3e */
+  --destructive: 0 84% 60%; /* #dc2626 */
+  --destructive-foreground: 0 0% 100%; /* #ffffff */
+  --border: 220 13% 91%; /* #d1d5db */
+  --input: 220 13% 91%; /* #d1d5db */
+  --ring: 157 100% 24%; /* #007a3e */
+
+  /* Custom map colors */
+  --map-default: 93 38% 75%; /* #a7d380 - Light green for default states */
+  --map-hover: 93 38% 40%; /* #446824 - Darker green for hover */
+  --map-selected: 157 100% 15%; /* #004a25 - Darker green for selected */
+  --map-light: 93 38% 75%; /* #a7d380 - Light green variant */
 }

@@ -1,11 +1,14 @@
 "use client";
-import { Flex, Box } from "@chakra-ui/react";
+import { Card } from "@/components/ui/card";
 
 const MyAccount = () => {
   return (
-    <Flex px={4} flexDirection="column">
-      <Box>Welcome, Meru Avwemoya to Mamapoote!~~ My account.</Box>
-    </Flex>
+    <div className="flex flex-col px-4 py-8 items-center justify-center min-h-[300px]">
+      <Card className="w-full max-w-md p-6 text-center shadow-lg">
+        Welcome, Meru Avwemoya to Mamapoote!~~ My account.
+      </Card>
+    </div>
   );
 };
+
 export default MyAccount;

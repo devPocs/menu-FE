@@ -1,7 +1,6 @@
-"use client";
+'use client';
+import MyMeal from '@/lib/pages/MyAccount';
 
-import OurMenu from "@/lib/pages/OurMenu";
-
-export default function Page() {
-  return <OurMenu />;
+export default function HomePage() {
+  return <MyMeal />;
 }

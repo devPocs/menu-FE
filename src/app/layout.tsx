@@ -1,19 +1,17 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import "./globals.css";
 import Providers from "./providers";
-import Nav from "@/lib/components/Nav";
-import Footer from "@/lib/components/Footer";
-
-import { Container } from "@chakra-ui/react";
 
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
   weight: ["100", "300", "400", "700", "900"],
 });
+
 export const metadata: Metadata = {
-  title: "Mamapoote",
-  description: "Premium Nigerian dishes in the UK",
+  title: "PUE",
+  description: "",
 };
 
 export default function RootLayout({
@@ -23,20 +21,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable}`} suppressHydrationWarning>
-      <body>
+      <body className={`${inter.className} flex min-h-screen flex-col`}>
         <Providers>
-          <Container
-            maxW="container.2xl"
-            bg="primary.100"
-            minH="100vh"
-            px={0}
-            display="flex"
-            flexDirection="column"
-          >
-            <Nav />
-            {children}
-            <Footer />
-          </Container>
+          <div className="flex min-h-screen flex-col bg-background px-6">
+            <main className="flex-1">{children}</main>
+            {/* <Footer /> */}
+          </div>
         </Providers>
       </body>
     </html>
